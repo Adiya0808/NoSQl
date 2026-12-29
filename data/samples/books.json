@@ -5,6 +5,8 @@
   "ISBN": "9780078022159",
   "category": "Computer Science",
   "publicationYear": 2019,
+  "totalCopies": 2,
+  "availableCopies": 1,
   "copies": [
     {
       "copyId": {"$oid": "675000000000000000000011"},
