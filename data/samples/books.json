@@ -1,0 +1,22 @@
+{
+  "_id": {"$oid": "675000000000000000000001"},
+  "title": "Database System Concepts",
+  "author": "Abraham Silberschatz",
+  "ISBN": "9780078022159",
+  "category": "Computer Science",
+  "publicationYear": 2019,
+  "copies": [
+    {
+      "copyId": {"$oid": "675000000000000000000011"},
+      "barcode": "LIB-1001",
+      "status": "available",
+      "condition": "good"
+    },
+    {
+      "copyId": {"$oid": "675000000000000000000012"},
+      "barcode": "LIB-1002",
+      "status": "borrowed",
+      "condition": "good"
+    }
+  ]
+}
